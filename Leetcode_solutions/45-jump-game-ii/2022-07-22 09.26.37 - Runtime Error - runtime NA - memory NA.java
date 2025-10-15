@@ -1,0 +1,24 @@
+class Solution {
+    public int jump(int[] nums) {
+        int count=0;
+    int i=0;
+        
+       for(i=0; i<nums.length-1; i++){
+        nums[i]=Math.max(nums[i], nums[i+1]);
+        while(i!=nums.length-1){
+           
+            i=i+nums[i];
+             
+            
+            count++;
+           
+        }
+        }
+      return count;
+    }
+}
+
+//23014
+//i=0 0+2 = 2
+//i=2 2+0=2
+//
